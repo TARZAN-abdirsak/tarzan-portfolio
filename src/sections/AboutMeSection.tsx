@@ -52,8 +52,7 @@ export default function AboutMeSection() {
 
     const [timeLeft, setTimeLeft] = useState("");
 
-    // Fixed UTC Launch Date - 14 days from 2026-11-23
-    const LAUNCH_DATE_UTC = "2026-12-07T17:30:00Z";
+    const LAUNCH_DATE_UTC = "2026-12-27T17:30:00Z";
 
     useEffect(() => {
         const targetTime = new Date(LAUNCH_DATE_UTC).getTime();
