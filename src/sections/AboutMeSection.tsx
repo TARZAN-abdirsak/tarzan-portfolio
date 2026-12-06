@@ -7,7 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useLanguage } from "@/context/LanguageContext";
 import { useCursor } from "@/context/CursorContext";
 import LanyardBadge from "@/components/ui/lanyard-badge";
-import profileImg from "@/assets/images/profile.jpg";
+import profileImg from "@/assets/images/tarzan_founder.jpg";
 
 
 export default function AboutMeSection() {
